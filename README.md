@@ -1,23 +1,33 @@
-LAPORAN PRAKTIKUM : VIRDAN ANDI WARDANA TRPL 2D
-1.Pertama tama bikin api buat film
-![alt text](<img/api FILM.jpg>)
+# API-FILM-DIRECTOR
 
-laluu bikin api untuk sutradaea nya
-![screenshot coding](<img/api SUTRADARA.jpg>)
+## Laporan Praktikum
+### Simple API CRUD for Movie and Director Management
 
-setelah itu kita coba metode CRUD
-![data 1](<img/get DATA1.jpg>)
+Pertama, membuat API untuk film.
+![API untuk Film](img/api FILM.jpg)
 
-![data 2](<img/get DATA2.jpg>)
+Kemudian, membuat API untuk sutradara.
+![API untuk Sutradara](img/api SUTRADARA.jpg)
 
-saya tambah data nya pakai POST
-![data film jadi data ketiga](<img/post DATA3 (BARU).jpg>)
-![data directors jadi data ketiga juga](<img/post DATA3 DIRECTORS (BARU).jpg>)
+### Metode CRUD
+Setelah itu, kita coba metode CRUD:
 
-sekarang saya UPDATE data ke 1 aja
-![update data 1](<img/update DATA1.jpg>)
-![hasil update dari data 1](<img/HASIL UPDATE.jpg>)
+**1. Operasi READ (GET)**
+![Mengambil semua data film](img/get DATA1.jpg)
+![Mengambil semua data sutradara](img/get DATA2.jpg)
 
-lalu yang terakhir ada DELETE
-![saya coba hapus data 3](<img/delete DATA3.jpg>)
-![lalu ini tampilan ketika sudah saya hapus data ke 3](<img/tampilan setelah DELETE.jpg>)
+**2. Operasi CREATE (POST)**
+Menambah data film baru.
+![Menambah data film baru](img/post DATA3 (BARU).jpg)
+Menambah data sutradara baru.
+![Menambah data sutradara baru](img/post DATA3 DIRECTORS (BARU).jpg)
+
+**3. Operasi UPDATE (PUT)**
+Memperbarui data film ke-1.
+![Memperbarui data film ke-1](img/update DATA1.jpg)
+![Hasil pembaruan data film](img/HASIL UPDATE.jpg)
+
+**4. Operasi DELETE**
+Menghapus data ke-3.
+![Menghapus data ke-3](img/delete DATA3.jpg)
+![Tampilan setelah data ke-3 dihapus](img/tampilan setelah DELETE.jpg)
